@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #0b0b0f;
+        color: #fff;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        z-index: 999;
+      }
+
+      .container {
+        width: min(1100px, 92%);
+        margin: 0 auto;
+      }
+
+      .nav .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 0;
+      }
+
+      .brand {
+        font-weight: 700;
+        letter-spacing: 0.3px;
+      }
+      .menu {
+        display: flex;
+        gap: 18px;
+        list-style: none;
+        opacity: 0.9;
+      }
+      .menu a:hover {
+        opacity: 0.7;
+      }
+
+      .btn {
+        padding: 12px 16px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.06);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+      }
+      .btn:hover {
+        opacity: 0.85;
+      }
+
+      .btn-primary {
+        background: #ffe14d;
+        color: #000;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        font-weight: 700;
+      }
+
+      .hero {
+        padding-top: 110px;
+        padding-bottom: 40px;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+        line-height: 1.1;
+        margin-bottom: 14px;
+      }
+
+      .hero p {
+        opacity: 0.85;
+        max-width: 70ch;
+        margin: 0 auto;
+      }
+
+      .social {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 22px;
+      }
+
+      form {
+        display: grid;
+        gap: 12px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 22px;
+        padding: 18px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+        min-height: auto; /* IMPORTANTE */
+      }
+
+      .form-wrap {
+        max-width: 720px;
+        margin: 22px auto 0 auto;
+      }
+
+      form {
+        margin-top: 14px;
+        display: grid;
+        gap: 12px;
+      }
+
+      .grid2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 14px 14px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: rgba(0, 0, 0, 0.35);
+        color: #fff;
+        outline: none;
+      }
+
+      textarea {
+        min-height: 130px;
+        resize: vertical;
+      }
+
+      input::placeholder,
+      textarea::placeholder {
+        opacity: 0.65;
+      }
+
+      .footer {
+        padding: 22px 0;
+        opacity: 0.7;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        margin-top: 40px;
+      }
+
+      .whats-float {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        width: 56px;
+        height: 56px;
+        border-radius: 18px;
+        background: #25d366;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+        z-index: 999;
+      }
+      .whats-float:hover {
+        opacity: 0.85;
+      }
+
+      .whats-float span {
+        font-size: 24px;
+      }
+
+      @media (max-width: 720px) {
+        .grid2 {
+          grid-template-columns: 1fr;
+        }
+        .hero h1 {
+          font-size: 34px;
+        }
+        .menu {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="nav">
+      <div class="container wrap">
+        <a class="brand" href="index.html">Nutri Viva</a>
+
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+
+        <a class="btn btn-primary" href="contato.html">Agendar</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h1>Contato</h1>
+        <p>
+          Escolha um canal (WhatsApp ou Instagram) ou envie uma mensagem pelo
+          formulário.
+        </p>
+
+        <div class="social">
+          <a
+            class="btn btn-primary"
+            target="_blank"
+            href="https://wa.me/5541999999999?text=Oi!%20Quero%20agendar%20uma%20consulta."
+          >
+            <img
+              src="https://img.icons8.com/3d-fluency/94/whatsapp-logo.png"
+              alt="WhatsApp"
+              style="width: 22px; height: 22px"
+            />
+            WhatsApp
+          </a>
+
+          <a
+            class="btn"
+            target="_blank"
+            href="https://instagram.com/seuinstagram"
+          >
+            <img
+              src="https://img.icons8.com/3d-fluency/94/instagram-logo.png"
+              alt="Instagram"
+              style="width: 22px; height: 22px"
+            />
+            Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
